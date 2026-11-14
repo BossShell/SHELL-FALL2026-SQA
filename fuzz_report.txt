@@ -1,0 +1,791 @@
+======================================================================
+COMP 5710/6710 - AUTOMATED DEFECT & FUZZING REPORT
+Generated at: 2026-11-09 23:57:52
+Total Executions: 462
+Total Defects/Unhandled Exceptions: 49
+======================================================================
+
+Defect #1
+Target Method  : parser.getKeyRecursively
+Payload Used   : {'key': None}, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
+    list2hold.append( (key_, depth_) )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #2
+Target Method  : parser.getKeyRecursively
+Payload Used   : {123: 'numeric_key'}, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
+    list2hold.append( (key_, depth_) )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #3
+Target Method  : parser.getKeyRecursively
+Payload Used   : {None: 'none_key'}, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
+    list2hold.append( (key_, depth_) )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #4
+Target Method  : parser.getKeyRecursively
+Payload Used   : {'nested': {'inner': {'deep': None}}}, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 67, in getKeyRecursively
+    list2hold.append( (key_, depth_) )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #5
+Target Method  : parser.getValsFromKey
+Payload Used   : {123: 'numeric_key'}, 123, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 125, in getValsFromKey
+    list_holder.append( value )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #6
+Target Method  : parser.getValsFromKey
+Payload Used   : {None: 'none_key'}, None, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'append'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 125, in getValsFromKey
+    list_holder.append( value )
+AttributeError: 'NoneType' object has no attribute 'append'
+
+----------------------------------------------------------------------
+Defect #7
+Target Method  : parser.getSingleDict4MultiDocs
+Payload Used   : None
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not iterable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/parser.py", line 373, in getSingleDict4MultiDocs
+    for dic in lis_dic:
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------------------------------------
+Defect #8
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, 0
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #9
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, 1
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #10
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, -1
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #11
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, 99999
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #12
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, None
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #13
+Target Method  : scanner.getItemFromSecret
+Payload Used   : None, 'bad_index'
+Exception Class: AttributeError
+Error Message  : 'NoneType' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'NoneType' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #14
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], 0
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #15
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], 1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #16
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], -1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #17
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], 99999
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #18
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], None
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #19
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [], 'bad_index'
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #20
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], 0
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #21
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], 1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #22
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], -1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #23
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], 99999
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #24
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], None
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #25
+Target Method  : scanner.getItemFromSecret
+Payload Used   : [None], 'bad_index'
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #26
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], 0
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #27
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], 1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #28
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], -1
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #29
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], 99999
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #30
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], None
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #31
+Target Method  : scanner.getItemFromSecret
+Payload Used   : ['test', 123, None], 'bad_index'
+Exception Class: AttributeError
+Error Message  : 'list' object has no attribute 'items'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
+    for key_name , key_tup in dict_sec.items():
+AttributeError: 'list' object has no attribute 'items'
+
+----------------------------------------------------------------------
+Defect #32
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, 0
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #33
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, 1
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #34
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, -1
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #35
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, 99999
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #36
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, None
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #37
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'key': None}, 'bad_index'
+Exception Class: TypeError
+Error Message  : 'NoneType' object is not subscriptable
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Defect #38
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {123: 'numeric_key'}, 99999
+Exception Class: IndexError
+Error Message  : string index out of range
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+IndexError: string index out of range
+
+----------------------------------------------------------------------
+Defect #39
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {123: 'numeric_key'}, None
+Exception Class: TypeError
+Error Message  : string indices must be integers
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: string indices must be integers
+
+----------------------------------------------------------------------
+Defect #40
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {123: 'numeric_key'}, 'bad_index'
+Exception Class: TypeError
+Error Message  : string indices must be integers
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: string indices must be integers
+
+----------------------------------------------------------------------
+Defect #41
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {None: 'none_key'}, 99999
+Exception Class: IndexError
+Error Message  : string index out of range
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+IndexError: string index out of range
+
+----------------------------------------------------------------------
+Defect #42
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {None: 'none_key'}, None
+Exception Class: TypeError
+Error Message  : string indices must be integers
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: string indices must be integers
+
+----------------------------------------------------------------------
+Defect #43
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {None: 'none_key'}, 'bad_index'
+Exception Class: TypeError
+Error Message  : string indices must be integers
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+TypeError: string indices must be integers
+
+----------------------------------------------------------------------
+Defect #44
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, 0
+Exception Class: KeyError
+Error Message  : 0
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: 0
+
+----------------------------------------------------------------------
+Defect #45
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, 1
+Exception Class: KeyError
+Error Message  : 1
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: 1
+
+----------------------------------------------------------------------
+Defect #46
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, -1
+Exception Class: KeyError
+Error Message  : -1
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: -1
+
+----------------------------------------------------------------------
+Defect #47
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, 99999
+Exception Class: KeyError
+Error Message  : 99999
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: 99999
+
+----------------------------------------------------------------------
+Defect #48
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, None
+Exception Class: KeyError
+Error Message  : None
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: None
+
+----------------------------------------------------------------------
+Defect #49
+Target Method  : scanner.getItemFromSecret
+Payload Used   : {'nested': {'inner': {'deep': None}}}, 'bad_index'
+Exception Class: KeyError
+Error Message  : 'bad_index'
+Traceback:
+Traceback (most recent call last):
+  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+    func(*args)
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
+    secret_data_list = key_tup[pos]
+KeyError: 'bad_index'
+
+----------------------------------------------------------------------
