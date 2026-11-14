@@ -13,6 +13,8 @@ import json
 from sarif_om import *
 from jschema_to_python.to_json import to_json
 
+from forensics_logger import forensic_audit
+
 '''Global SarifLog Object definition and Rule definition for SLI-KUBE. Rule IDs are ordered by the sequence as it appears in the TOSEM paper'''
 
 sarif_log = SarifLog(version='2.1.0',schema_uri='https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json', runs =[])
@@ -70,6 +72,7 @@ def getYAMLFiles(path_to_dir):
                valid_.append(full_p_file)
     return valid_ 
 
+@forensic_audit
 def isValidUserName(uName): 
     valid = True
     if (isinstance( uName , str)  ): 
@@ -81,6 +84,7 @@ def isValidUserName(uName):
         valid = False   
     return valid
 
+@forensic_audit
 def isValidPasswordName(pName): 
     valid = True
     if (isinstance( pName , str)  ): 
@@ -92,6 +96,7 @@ def isValidPasswordName(pName):
         valid = False               
     return valid
 
+@forensic_audit
 def isValidKey(keyName): 
     valid = False 
     if ( isinstance( keyName, str )  ):
@@ -103,6 +108,7 @@ def isValidKey(keyName):
         valid = False                      
     return valid    
 
+@forensic_audit
 def checkIfValidSecret(single_config_val):
     flag2Ret = False 
     # print(type( single_config_val ), single_config_val  )
@@ -228,6 +234,7 @@ def scanForOverPrivileges(script_path):
                                 run.results.append(result)
     return privi_dict_return 
 
+@forensic_audit
 def getItemFromSecret( dict_sec, pos ): 
     dic2ret = {}
     cnt     = 0 

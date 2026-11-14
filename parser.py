@@ -15,6 +15,8 @@ import re
 import subprocess
 import os
 
+from forensics_logger import forensic_audit
+
 #update basepath
 base_path = r" "
 
@@ -31,6 +33,7 @@ def checkIfWeirdYAML(yaml_script):
     return val 
 
 
+@forensic_audit
 def keyMiner(dic_, value):
   '''
   If you give a value, then this function gets the corresponding key, and the keys that call the key 
@@ -52,7 +55,7 @@ def keyMiner(dic_, value):
         return [str(i)] + p
 
 
-
+@forensic_audit
 def getKeyRecursively(  dict_, list2hold,  depth_ = 0  ) :
     '''
     gives you ALL keys in a regular/nested dictionary 
@@ -74,6 +77,7 @@ def getKeyRecursively(  dict_, list2hold,  depth_ = 0  ) :
                 list2hold.append( (key_, depth_) ) 
     #print(list2hold)               
 
+@forensic_audit
 def getValuesRecursively(  dict_   ) :
     '''
     gives you ALL values in a regular/nested dictionary 
@@ -108,7 +112,7 @@ def checkIfValidK8SYaml(path2yaml):
     return val2ret
 
 
-
+@forensic_audit
 def getValsFromKey(dict_, target, list_holder  ):
     '''
     If you give a key, then this function gets the corresponding values 
@@ -361,7 +365,7 @@ def show_line_for_paths(  filepath, key): #key_jsonpath_mapping is a global dict
     return lines
 
 
-
+@forensic_audit
 def getSingleDict4MultiDocs( lis_dic ):
     dict2ret = {} 
     key_lis  = []
