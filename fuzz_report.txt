@@ -1,6 +1,6 @@
 ======================================================================
 COMP 5710/6710 - AUTOMATED DEFECT & FUZZING REPORT
-Generated at: 2026-11-09 23:57:52
+Generated at: 2026-12-01 00:27:41
 Total Executions: 462
 Total Defects/Unhandled Exceptions: 49
 ======================================================================
@@ -12,9 +12,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
     list2hold.append( (key_, depth_) )
@@ -28,9 +28,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
     list2hold.append( (key_, depth_) )
@@ -44,9 +44,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 77, in getKeyRecursively
     list2hold.append( (key_, depth_) )
@@ -60,9 +60,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 67, in getKeyRecursively
     list2hold.append( (key_, depth_) )
@@ -76,9 +76,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 125, in getValsFromKey
     list_holder.append( value )
@@ -92,9 +92,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'append'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 125, in getValsFromKey
     list_holder.append( value )
@@ -108,9 +108,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not iterable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/parser.py", line 373, in getSingleDict4MultiDocs
     for dic in lis_dic:
@@ -124,9 +124,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -140,9 +140,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -156,9 +156,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -172,9 +172,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -188,9 +188,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -204,9 +204,9 @@ Exception Class: AttributeError
 Error Message  : 'NoneType' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -220,9 +220,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -236,9 +236,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -252,9 +252,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -268,9 +268,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -284,9 +284,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -300,9 +300,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -316,9 +316,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -332,9 +332,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -348,9 +348,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -364,9 +364,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -380,9 +380,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -396,9 +396,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -412,9 +412,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -428,9 +428,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -444,9 +444,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -460,9 +460,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -476,9 +476,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -492,9 +492,9 @@ Exception Class: AttributeError
 Error Message  : 'list' object has no attribute 'items'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 241, in getItemFromSecret
     for key_name , key_tup in dict_sec.items():
@@ -508,9 +508,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -524,9 +524,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -540,9 +540,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -556,9 +556,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -572,9 +572,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -588,9 +588,9 @@ Exception Class: TypeError
 Error Message  : 'NoneType' object is not subscriptable
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -604,9 +604,9 @@ Exception Class: IndexError
 Error Message  : string index out of range
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -620,9 +620,9 @@ Exception Class: TypeError
 Error Message  : string indices must be integers
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -636,9 +636,9 @@ Exception Class: TypeError
 Error Message  : string indices must be integers
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -652,9 +652,9 @@ Exception Class: IndexError
 Error Message  : string index out of range
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -668,9 +668,9 @@ Exception Class: TypeError
 Error Message  : string indices must be integers
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -684,9 +684,9 @@ Exception Class: TypeError
 Error Message  : string indices must be integers
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -700,9 +700,9 @@ Exception Class: KeyError
 Error Message  : 0
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -716,9 +716,9 @@ Exception Class: KeyError
 Error Message  : 1
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -732,9 +732,9 @@ Exception Class: KeyError
 Error Message  : -1
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -748,9 +748,9 @@ Exception Class: KeyError
 Error Message  : 99999
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -764,9 +764,9 @@ Exception Class: KeyError
 Error Message  : None
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]
@@ -780,9 +780,9 @@ Exception Class: KeyError
 Error Message  : 'bad_index'
 Traceback:
 Traceback (most recent call last):
-  File "/home/boss/school/COMP6710/project/fuzz.py", line 108, in execute_test
+  File "/home/boss/school/COMP6710/project/./fuzz.py", line 108, in execute_test
     func(*args)
-  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 42, in wrapper
+  File "/home/boss/school/COMP6710/project/forensics_logger.py", line 43, in wrapper
     result = func(*args, **kwargs)
   File "/home/boss/school/COMP6710/project/scanner.py", line 242, in getItemFromSecret
     secret_data_list = key_tup[pos]

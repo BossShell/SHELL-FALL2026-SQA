@@ -77,7 +77,7 @@ STRUCTURAL_MUTATIONS = [
 
 
 # ---------------------------------------------------------
-# Test Harness Execution Layer
+# Test Harness
 # ---------------------------------------------------------
 class Fuzzer:
     def __init__(self):
