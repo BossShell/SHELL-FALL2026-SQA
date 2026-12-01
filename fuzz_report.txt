@@ -1,6 +1,6 @@
 ======================================================================
 COMP 5710/6710 - AUTOMATED DEFECT & FUZZING REPORT
-Generated at: 2026-12-01 00:27:41
+Generated at: 2026-12-01 01:11:58
 Total Executions: 462
 Total Defects/Unhandled Exceptions: 49
 ======================================================================
