@@ -15,7 +15,7 @@ three core SQA mechanisms were implemented and automated via GitHub Actions:
 1. **Automated Fuzz Testing (`fuzz.py`):** Automated input generation targeting 10 Python functions
    from the slikube library, outputting structured crash and anomaly diagnostics to `fuzz_report.log`.
 2. **Forensic Execution Auditing (`forensics_logger.py`):** Non-invasive `@forensic_audit` Python
-   decorators applied to the same 10 functions that were targetted in the fuzzing phase. These
+   decorators applied to the same 10 functions that were targeted in the fuzzing phase. These
    forensics decorators record timestamps, function identifiers, input arguments, return states,
    and unhandled exceptions into `forensics.log`.
 3. **Continuous Integration (GitHub Actions):** Automated workflow triggered on every pushed commit
@@ -122,7 +122,7 @@ repository:
 1. Checks out the repository and sets up the Python runtime environment.
 2. Executes `python fuzz.py` (which simultaneously exercises all 10 `@forensic_audit`-decorated
    functions).
-3. Uploads both `fuzz_report.log` and `forensics.log` via `actions/upload-artifact` for permanent
+3. Uploads both `fuzz_report.txt` and `forensics.log` via `actions/upload-artifact` for permanent
    retention.
 
 ### Execution Evidence (Logs & Screenshots)
@@ -143,7 +143,7 @@ repository:
 1. **Decorators Provide Clean Forensic Separation:** Using `@forensic_audit` decorators kept
    `slikube`'s core parsing and security-scanning logic completely intact and readable while
    guaranteeing uniform logging across all 10 instrumented methods—even when functions exited early
-   via exceptions. Fucntion decorators are a very powerful tool in python.
+   via exceptions. Function decorators are a very powerful tool in python.
 2. **Type & Null Assumptions Dominate Python Parser Defects:** Property-based and boundary fuzzing
    quickly revealed that helper functions in `slikube` implicitly assume well-formed `str` or `dict`
    inputs; passing `None`, integers, or nested lists immediately exposed unhandled `TypeError` and

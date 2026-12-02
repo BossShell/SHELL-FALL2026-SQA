@@ -1,7 +1,7 @@
+import json
 import logging
 import time
 import traceback
-import json
 from functools import wraps
 
 # Setup forensics logger
@@ -35,7 +35,7 @@ def forensic_audit(func):
         args_summary = [
             {"type": type(a).__name__, "repr": repr(a)[:60]} for a in args
         ]
-        
+
         record_forensic_entry("METHOD_ENTRY", method_name, args_summary=args_summary)
         start_t = time.perf_counter()
 

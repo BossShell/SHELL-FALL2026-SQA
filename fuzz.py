@@ -13,27 +13,25 @@ scanner.isValidPasswordName(pName)
 scanner.isValidKey(keyName)
 scanner.getItemFromSecret(dict_sec, pos)
 scanner.checkIfValidSecret(single_config_val)
-
 """
 
 import sys
-import os
 import traceback
 from datetime import datetime
 
 from parser import (
-    keyMiner,
     getKeyRecursively,
-    getValuesRecursively,
-    getValsFromKey,
     getSingleDict4MultiDocs,
+    getValsFromKey,
+    getValuesRecursively,
+    keyMiner,
 )
 from scanner import (
-    isValidUserName,
-    isValidPasswordName,
-    isValidKey,
-    getItemFromSecret,
     checkIfValidSecret,
+    getItemFromSecret,
+    isValidKey,
+    isValidPasswordName,
+    isValidUserName,
 )
 
 # ---------------------------------------------------------
